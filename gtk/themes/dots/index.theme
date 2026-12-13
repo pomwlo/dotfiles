@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=dots
+Comment=Matugen GTK theme
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=dots
+MetacityTheme=dots
+IconTheme=Adwaita
+CursorTheme=macOS

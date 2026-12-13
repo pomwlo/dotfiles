@@ -1,0 +1,48 @@
+{
+    "layer": "top",
+    "position": "top",
+    "passthrough": true,
+
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["custom/clock"],
+    "modules-right": ["network", "custom/seperator", "pulseaudio", "custom/seperator", "battery"],
+
+    "custom/seperator": {
+        "format": "|",
+        "tooltip": false
+    },
+
+    "hyprland/workspaces": {
+        "format": "{id}",
+        "sort-by-number": true,
+        "disable-scroll": true,
+        "persistent-workspaces": {
+            "*": 5
+        }
+    },
+
+    "network": {
+        "format": "{essid}",
+        "format-wifi": "{essid}",
+        "format-ethernet": "ethernet",
+        "format-disconnected": "off",
+        "tooltip": false
+    },
+
+    "pulseaudio": {
+        "format": "vol {volume}%",
+        "format-muted": "muted",
+        "tooltip": false
+    },
+
+    "battery": {
+        "format": "bat {capacity}%",
+        "tooltip": false
+    },
+
+    "custom/clock": {
+        "exec": "~/.dots/waybar/clock/clock.sh",
+        "interval": 1,
+        "tooltip": false
+    }
+}

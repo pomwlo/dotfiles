@@ -1,0 +1,69 @@
+@import "matugen.css";
+
+/*
+ * Previous right-module colors:
+ * #battery      -> @bright2
+ * #custom-clock -> @bright3
+ * #network      -> @bright4
+ * #pulseaudio   -> #fab387
+ */
+
+* {
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    text-shadow: none;
+
+    font-family: sans-serif;
+    font-size: 14px;
+
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+}
+
+window#waybar {
+    background: alpha(@surface, 0.9);
+    color: @on_surface;
+}
+
+.modules-left {
+    padding-left: 2px;
+}
+
+.modules-right {
+    padding-right: 2px;
+}
+
+#battery,
+#custom-clock,
+#network,
+#pulseaudio {
+    font-weight: bold;
+    margin: 4px 6px;
+}
+
+#custom-seperator {
+    color: @on_surface_variant;
+}
+
+#workspaces {
+    font-weight: bold;
+    margin: 4px 6px 4px 3px;
+}
+
+#workspaces button {
+    background: transparent;
+    color: alpha(@on_surface, 0.38);
+    margin: 0 5px;
+    padding: 0 2px;
+}
+
+#workspaces button.active {
+    color: @on_surface;
+    box-shadow: inset 0 -2px @on_surface;
+}
+
+#workspaces button.active.empty:not(.persistent) {
+    color: alpha(@on_surface, 0.38);
+}

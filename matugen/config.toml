@@ -1,0 +1,45 @@
+[config]
+source_color_index = 0
+
+[templates.foot]
+input_path = '~/.dots/matugen/templates/foot.ini'
+output_path = '~/.dots/foot/matugen.ini'
+post_hook = 'pkill -SIGUSR1 foot 2>/dev/null || true'
+
+[templates.waybar]
+input_path = '~/.dots/matugen/templates/waybar.css'
+output_path = '~/.dots/waybar/matugen.css'
+post_hook = 'pkill -SIGUSR2 waybar 2>/dev/null || true'
+
+[templates.fuzzel]
+input_path = '~/.dots/matugen/templates/fuzzel.ini'
+output_path = '~/.dots/fuzzel/matugen.ini'
+
+[templates.hyprland]
+input_path = '~/.dots/matugen/templates/hyprland.lua'
+output_path = '~/.dots/hypr/matugen.lua'
+
+[templates.nvim]
+input_path = '~/.dots/matugen/templates/nvim.lua'
+output_path = '~/.dots/nvim/matugen.lua'
+
+[templates.dunst]
+input_path = '~/.dots/matugen/templates/dunst.ini'
+output_path = '~/.dots/dunst/dunstrc.d/matugen.conf'
+post_hook = 'dunstctl reload 2>/dev/null || true'
+
+[templates.gtk3]
+input_path = '~/.dots/matugen/templates/gtk.css'
+output_path = '~/.dots/gtk/gtk-3.0/matugen.css'
+
+[templates.gtk4]
+input_path = '~/.dots/matugen/templates/gtk.css'
+output_path = '~/.dots/gtk/gtk-4.0/matugen.css'
+
+[templates.gtk3-theme]
+input_path = '~/.dots/matugen/templates/gtk.css'
+output_path = '~/.dots/gtk/themes/dots/gtk-3.0/matugen.css'
+
+[templates.gtk4-theme]
+input_path = '~/.dots/matugen/templates/gtk.css'
+output_path = '~/.dots/gtk/themes/dots/gtk-4.0/matugen.css'
